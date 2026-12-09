@@ -1,0 +1,52 @@
+{
+  "language": "Python 3.11.2",
+  "platform": "Linux",
+  "project_shape": "library",
+  "source_extensions": [
+    ".py"
+  ],
+  "testing": "deferred",
+  "build_command": "python3 -m compileall -q stripefoundry",
+  "workflow_checks": [
+    {
+      "workflow_id": "encode",
+      "command": "python3 -B -m stripefoundry encode"
+    },
+    {
+      "workflow_id": "decode",
+      "command": "python3 -B -m stripefoundry decode"
+    },
+    {
+      "workflow_id": "repair",
+      "command": "python3 -B -m stripefoundry repair"
+    },
+    {
+      "workflow_id": "scrub",
+      "command": "python3 -B -m stripefoundry scrub"
+    },
+    {
+      "workflow_id": "manifest",
+      "command": "python3 -B -m stripefoundry manifest"
+    },
+    {
+      "workflow_id": "range",
+      "command": "python3 -B -m stripefoundry range"
+    },
+    {
+      "workflow_id": "domains",
+      "command": "python3 -B -m stripefoundry domains"
+    },
+    {
+      "workflow_id": "rank",
+      "command": "python3 -B -m stripefoundry rank"
+    },
+    {
+      "workflow_id": "empty",
+      "command": "python3 -B -m stripefoundry empty"
+    },
+    {
+      "workflow_id": "systematic",
+      "command": "python3 -B -m stripefoundry systematic"
+    }
+  ]
+}

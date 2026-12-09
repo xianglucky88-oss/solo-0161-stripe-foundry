@@ -1,0 +1,433 @@
+{
+  "name": "Stripe Foundry",
+  "project_shape": "library",
+  "modules": [
+    {
+      "id": "__init__",
+      "paths": [
+        "stripefoundry/__init__.py"
+      ],
+      "responsibility": "导出供训练检查点存储层消费的公开 API。"
+    },
+    {
+      "id": "__main__",
+      "paths": [
+        "stripefoundry/__main__.py"
+      ],
+      "responsibility": "从命令行运行受检的示例检查点工作流。"
+    },
+    {
+      "id": "assessment",
+      "paths": [
+        "stripefoundry/assessment.py"
+      ],
+      "responsibility": "区分缺失、损坏和通过清单验证的输入槽。"
+    },
+    {
+      "id": "budget",
+      "paths": [
+        "stripefoundry/budget.py"
+      ],
+      "responsibility": "限制单次存储操作的内存数据量和条带数。"
+    },
+    {
+      "id": "bundle",
+      "paths": [
+        "stripefoundry/bundle.py"
+      ],
+      "responsibility": "定义编码操作交付给存储宿主的清单和分片。"
+    },
+    {
+      "id": "byte_range",
+      "paths": [
+        "stripefoundry/byte_range.py"
+      ],
+      "responsibility": "只恢复指定半开字节区间相交的条带。"
+    },
+    {
+      "id": "collection",
+      "paths": [
+        "stripefoundry/collection.py"
+      ],
+      "responsibility": "按条带收集分片并拒绝重复或游离的槽位。"
+    },
+    {
+      "id": "combine",
+      "paths": [
+        "stripefoundry/combine.py"
+      ],
+      "responsibility": "按有限域系数线性组合定宽字节槽。"
+    },
+    {
+      "id": "decoded",
+      "paths": [
+        "stripefoundry/decoded.py"
+      ],
+      "responsibility": "验证重建系统数据与清单的逐槽身份。"
+    },
+    {
+      "id": "demo",
+      "paths": [
+        "stripefoundry/demo.py"
+      ],
+      "responsibility": "演示条带编码、擦除恢复、校验与故障域消费。"
+    },
+    {
+      "id": "digest",
+      "paths": [
+        "stripefoundry/digest.py"
+      ],
+      "responsibility": "生成负载摘要及摘要字面校验。"
+    },
+    {
+      "id": "elimination",
+      "paths": [
+        "stripefoundry/elimination.py"
+      ],
+      "responsibility": "生成消元后的矩阵和实际主元列。"
+    },
+    {
+      "id": "encoding",
+      "paths": [
+        "stripefoundry/encoding.py"
+      ],
+      "responsibility": "创建按槽寻址的系统码分片及独立清单。"
+    },
+    {
+      "id": "field",
+      "paths": [
+        "stripefoundry/field.py"
+      ],
+      "responsibility": "实现有限域乘法、逆元和幂。"
+    },
+    {
+      "id": "generator",
+      "paths": [
+        "stripefoundry/generator.py"
+      ],
+      "responsibility": "将 Vandermonde 行归一化成系统生成矩阵。"
+    },
+    {
+      "id": "integrity",
+      "paths": [
+        "stripefoundry/integrity.py"
+      ],
+      "responsibility": "将分片摘要与其条带和槽身份相绑定。"
+    },
+    {
+      "id": "inverse",
+      "paths": [
+        "stripefoundry/inverse.py"
+      ],
+      "responsibility": "用扩展矩阵解码系统的逆矩阵。"
+    },
+    {
+      "id": "join",
+      "paths": [
+        "stripefoundry/join.py"
+      ],
+      "responsibility": "按长短尾规则输出并验证完整负载。"
+    },
+    {
+      "id": "layout",
+      "paths": [
+        "stripefoundry/layout.py"
+      ],
+      "responsibility": "约束每条带的数据槽数、奇偶槽数和字节宽度。"
+    },
+    {
+      "id": "manifest",
+      "paths": [
+        "stripefoundry/manifest.py"
+      ],
+      "responsibility": "验证清单大小、摘要形状与有效负载长度。"
+    },
+    {
+      "id": "margin",
+      "paths": [
+        "stripefoundry/margin.py"
+      ],
+      "responsibility": "计算损失指定故障域后仍可承受的额外擦除数。"
+    },
+    {
+      "id": "placement",
+      "paths": [
+        "stripefoundry/placement.py"
+      ],
+      "responsibility": "将有限槽均匀轮转分配给可辨识故障域。"
+    },
+    {
+      "id": "rank",
+      "paths": [
+        "stripefoundry/rank.py"
+      ],
+      "responsibility": "核对任意候选所提供的独立方程数。"
+    },
+    {
+      "id": "reconstruction",
+      "paths": [
+        "stripefoundry/reconstruction.py"
+      ],
+      "responsibility": "将验证通过的槽还原为原始系统数据槽。"
+    },
+    {
+      "id": "recovery",
+      "paths": [
+        "stripefoundry/recovery.py"
+      ],
+      "responsibility": "按清单恢复一个条带或完整检查点。"
+    },
+    {
+      "id": "repair",
+      "paths": [
+        "stripefoundry/repair.py"
+      ],
+      "responsibility": "按需重建损坏和缺失槽并核验待提交内容。"
+    },
+    {
+      "id": "scan",
+      "paths": [
+        "stripefoundry/scan.py"
+      ],
+      "responsibility": "汇总整份归档的逐条带巡检结果。"
+    },
+    {
+      "id": "selection",
+      "paths": [
+        "stripefoundry/selection.py"
+      ],
+      "responsibility": "挑选足够多可用槽并附带失效条带号。"
+    },
+    {
+      "id": "split",
+      "paths": [
+        "stripefoundry/split.py"
+      ],
+      "responsibility": "划分原负载并按照数据槽宽度填充短尾。"
+    },
+    {
+      "id": "stripe",
+      "paths": [
+        "stripefoundry/stripe.py"
+      ],
+      "responsibility": "为分片提供条带号与槽号两个坐标。"
+    },
+    {
+      "id": "tables",
+      "paths": [
+        "stripefoundry/tables.py"
+      ],
+      "responsibility": "构建 GF(256) 的原根幂表和对数表。"
+    },
+    {
+      "id": "wire",
+      "paths": [
+        "stripefoundry/wire.py"
+      ],
+      "responsibility": "以确定版本和严格字段合同编码归档清单。"
+    }
+  ],
+  "workflows": [
+    {
+      "id": "encode",
+      "name": "编码完整条带与短尾",
+      "module_ids": [
+        "layout",
+        "split",
+        "generator",
+        "encoding",
+        "manifest"
+      ],
+      "steps": [
+        "将 73 字节分槽",
+        "生成校验分片",
+        "输出清单"
+      ],
+      "success": "产生 4 个条带共 20 槽且末端零填充",
+      "failure": "非法形状拒绝",
+      "verification": "检查分片数量、数据原样和末端填充",
+      "entry": "python3 -B -m stripefoundry encode"
+    },
+    {
+      "id": "decode",
+      "name": "按擦除集合恢复",
+      "module_ids": [
+        "collection",
+        "assessment",
+        "selection",
+        "reconstruction",
+        "join"
+      ],
+      "steps": [
+        "去掉每行两个分片",
+        "恢复系统槽",
+        "核对整份摘要"
+      ],
+      "success": "恢复 73 字节与输入一致",
+      "failure": "超过冗余量时报告失败条带",
+      "verification": "比较原缓冲区与恢复序列",
+      "entry": "python3 -B -m stripefoundry decode"
+    },
+    {
+      "id": "repair",
+      "name": "修补缺失或损伤槽",
+      "module_ids": [
+        "assessment",
+        "repair",
+        "recovery",
+        "integrity"
+      ],
+      "steps": [
+        "剔除坏槽",
+        "构造修补槽",
+        "回填并复原"
+      ],
+      "success": "只修复第 1 与第 3 槽",
+      "failure": "不可解的损伤不返回部分修补",
+      "verification": "逐槽比较旧清单与实际补丁",
+      "entry": "python3 -B -m stripefoundry repair"
+    },
+    {
+      "id": "scrub",
+      "name": "逐槽巡检",
+      "module_ids": [
+        "collection",
+        "assessment",
+        "integrity",
+        "scan"
+      ],
+      "steps": [
+        "扫描混有错片和缺片的条带",
+        "输出状态"
+      ],
+      "success": "明确报告坏槽和缺槽",
+      "failure": "重复坐标被拒绝",
+      "verification": "核对首条带三组槽",
+      "entry": "python3 -B -m stripefoundry scrub"
+    },
+    {
+      "id": "manifest",
+      "name": "清单交换",
+      "module_ids": [
+        "manifest",
+        "wire",
+        "layout",
+        "recovery"
+      ],
+      "steps": [
+        "编码清单",
+        "重新读入",
+        "恢复原负载"
+      ],
+      "success": "读入对象与原清单相同",
+      "failure": "未知版本被拒绝",
+      "verification": "比较对象和恢复字节",
+      "entry": "python3 -B -m stripefoundry manifest"
+    },
+    {
+      "id": "range",
+      "name": "字节区间读取",
+      "module_ids": [
+        "byte_range",
+        "collection",
+        "recovery",
+        "reconstruction"
+      ],
+      "steps": [
+        "选择跨边界半开区间",
+        "只恢复相交条带"
+      ],
+      "success": "得到 18 个匹配字节",
+      "failure": "相交层无解时失败",
+      "verification": "对照原字节切片",
+      "entry": "python3 -B -m stripefoundry range"
+    },
+    {
+      "id": "domains",
+      "name": "失效域裕度消费",
+      "module_ids": [
+        "placement",
+        "margin",
+        "collection",
+        "recovery"
+      ],
+      "steps": [
+        "轮转分配",
+        "逐域剥除",
+        "恢复检查"
+      ],
+      "success": "三个域裕度为 0、0、1",
+      "failure": "重复域名拒绝",
+      "verification": "去掉任一域后逐字节复算",
+      "entry": "python3 -B -m stripefoundry domains"
+    },
+    {
+      "id": "rank",
+      "name": "候选方程秩检查",
+      "module_ids": [
+        "rank",
+        "generator",
+        "elimination",
+        "field"
+      ],
+      "steps": [
+        "从生成矩阵取独立行",
+        "插入重复行再检查"
+      ],
+      "success": "秩从 3 下降到 2",
+      "failure": "重复并不虚增自由度",
+      "verification": "手选完整和重复两套并比较",
+      "entry": "python3 -B -m stripefoundry rank"
+    },
+    {
+      "id": "empty",
+      "name": "编码和读取空档",
+      "module_ids": [
+        "encoding",
+        "manifest",
+        "join",
+        "byte_range"
+      ],
+      "steps": [
+        "编码空字节",
+        "用空槽集恢复"
+      ],
+      "success": "恢复空字节且无条带",
+      "failure": "非空请求越界",
+      "verification": "核对空档身份与拒绝",
+      "entry": "python3 -B -m stripefoundry empty"
+    },
+    {
+      "id": "systematic",
+      "name": "只消费原始系统槽",
+      "module_ids": [
+        "encoding",
+        "selection",
+        "reconstruction",
+        "recovery"
+      ],
+      "steps": [
+        "剥除全部奇偶槽",
+        "按原数据槽恢复"
+      ],
+      "success": "原样恢复且未读取奇偶槽",
+      "failure": "任一数据槽缺失时无解",
+      "verification": "比较原字节与精确缺片边界",
+      "entry": "python3 -B -m stripefoundry systematic"
+    }
+  ],
+  "complexity": {
+    "mechanisms": [
+      "systematic",
+      "mix",
+      "partition",
+      "shard_digest",
+      "assess",
+      "recover_stripe",
+      "read_range",
+      "repair",
+      "domain_margins",
+      "rank"
+    ]
+  }
+}
