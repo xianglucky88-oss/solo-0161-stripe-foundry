@@ -31,3 +31,17 @@ print([(shard.number, shard.slot) for shard in repair(bundle.manifest, available
 ```
 
 [产品规格](PROJECT_SPEC.md)列出边界、模块职责和公开工作流。示例会核对可观察结果。正式测试套件留待后续工作。
+
+## 原生窗口交付
+
+检查点宿主可为各逻辑槽预留写入窗口，经 `native/` 下的原生入口（C ABI，
+C/C++/Rust 均可接入）一次调用填好全部窗口并拿到旧恢复入口可读的完整清单。
+宿主可按 8 KiB 或 32 KiB 暂存档位交付，默认档位由 `reports/tier_defaults.json`
+按布局给出。详见 [native/README.md](native/README.md)。
+
+```sh
+make -C native            # 构建原生库
+make -C native test       # C 检查与 C++ 冒烟
+python3 tests/test_windowed.py   # 新旧路径一致性
+python3 tools/bench.py           # 生成性能报告与默认档位
+```

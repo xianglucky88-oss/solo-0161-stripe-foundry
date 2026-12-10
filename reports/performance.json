@@ -1,0 +1,3152 @@
+{
+  "defaults": {
+    "8x4x4096": 8192,
+    "8x4x65536": 8192,
+    "8x8x4096": 8192,
+    "8x8x65536": 8192
+  },
+  "evidence": {
+    "8x4x4096": {
+      "full": 1,
+      "short": 0
+    },
+    "8x4x65536": {
+      "full": 1,
+      "short": 0
+    },
+    "8x8x4096": {
+      "full": 0,
+      "short": 0
+    },
+    "8x8x65536": {
+      "full": 0,
+      "short": 1
+    }
+  },
+  "gates": [
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 0,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 0,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 1,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 1,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 2,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 2,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 3,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 3,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 4,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 4,
+      "kind": "full",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 0,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 0,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 1,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 1,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 2,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 2,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 3,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 3,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    },
+    {
+      "config": "t8",
+      "divisor": 512,
+      "group": 4,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 8192
+    },
+    {
+      "config": "t32",
+      "divisor": 128,
+      "group": 4,
+      "kind": "short",
+      "layout": "8x8x65536",
+      "ok": true,
+      "old_staging": 4803271,
+      "staging": 32768
+    }
+  ],
+  "records": {
+    "8x4x4096": {
+      "full": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "b71ff565a9fdf36d7af09628d12def6aaa3be89c6be9328706d281cd5e6847a7",
+            "median_ns": 33622558,
+            "mem_extra_bytes": 409600,
+            "payload_size": 131072,
+            "samples_ns": [
+              33643809,
+              35638067,
+              32832846,
+              33489642,
+              33622558
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "b71ff565a9fdf36d7af09628d12def6aaa3be89c6be9328706d281cd5e6847a7",
+            "median_ns": 1607257,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1620674,
+              1607257,
+              1604632,
+              1619757,
+              1596340
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "b71ff565a9fdf36d7af09628d12def6aaa3be89c6be9328706d281cd5e6847a7",
+            "median_ns": 1613174,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1616049,
+              1591548,
+              1613174,
+              1587049,
+              1742465
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3602b9731495fccfb4aa9aa95b6413c97625459d73a25c0de6494953aae15d6e",
+            "median_ns": 33207807,
+            "mem_extra_bytes": 409600,
+            "payload_size": 131072,
+            "samples_ns": [
+              33143848,
+              33010514,
+              34520021,
+              33207807,
+              34807272
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3602b9731495fccfb4aa9aa95b6413c97625459d73a25c0de6494953aae15d6e",
+            "median_ns": 1617965,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1617965,
+              1627257,
+              1810758,
+              1593590,
+              1617799
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3602b9731495fccfb4aa9aa95b6413c97625459d73a25c0de6494953aae15d6e",
+            "median_ns": 1622215,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1622215,
+              1600007,
+              1641798,
+              1857758,
+              1622049
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "f7b996c51ac8fdac43898d7ea462f2da1e04a75ab995b35f4dcfe66df9552515",
+            "median_ns": 33151348,
+            "mem_extra_bytes": 409600,
+            "payload_size": 131072,
+            "samples_ns": [
+              33137181,
+              32854972,
+              33151348,
+              33284974,
+              33879602
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "f7b996c51ac8fdac43898d7ea462f2da1e04a75ab995b35f4dcfe66df9552515",
+            "median_ns": 1600340,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1599673,
+              1604257,
+              1585798,
+              1636507,
+              1600340
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "f7b996c51ac8fdac43898d7ea462f2da1e04a75ab995b35f4dcfe66df9552515",
+            "median_ns": 1704590,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1635756,
+              1704590,
+              1909133,
+              1915508,
+              1635715
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3170095e918c592a510f84d4574db003f0afc0144ee66dee8f2581705c20f92d",
+            "median_ns": 33429766,
+            "mem_extra_bytes": 413696,
+            "payload_size": 131072,
+            "samples_ns": [
+              33731476,
+              33244266,
+              33453016,
+              33429766,
+              33279349
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3170095e918c592a510f84d4574db003f0afc0144ee66dee8f2581705c20f92d",
+            "median_ns": 1604673,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1604673,
+              1604715,
+              1598965,
+              1602298,
+              1612424
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "3170095e918c592a510f84d4574db003f0afc0144ee66dee8f2581705c20f92d",
+            "median_ns": 1648215,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1630756,
+              1679840,
+              1660548,
+              1648215,
+              1621715
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "126248baf9c48bdc301f4073b583825c0a30939d53f755abfaf5d67890e68374",
+            "median_ns": 33758976,
+            "mem_extra_bytes": 409600,
+            "payload_size": 131072,
+            "samples_ns": [
+              34175269,
+              34016310,
+              33758976,
+              33551100,
+              33452683
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "126248baf9c48bdc301f4073b583825c0a30939d53f755abfaf5d67890e68374",
+            "median_ns": 1598881,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1591215,
+              1619507,
+              1743633,
+              1592923,
+              1598881
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "126248baf9c48bdc301f4073b583825c0a30939d53f755abfaf5d67890e68374",
+            "median_ns": 1604882,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              1634840,
+              1604882,
+              1606965,
+              1590590,
+              1603424
+            ],
+            "staging_highwater": 7646
+          }
+        }
+      ],
+      "short": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "ad854fd85ac0d689b52cec084a382b50b67e70205d67b6fb4683558dab31e534",
+            "median_ns": 34126311,
+            "mem_extra_bytes": 413696,
+            "payload_size": 114705,
+            "samples_ns": [
+              34365478,
+              32785680,
+              37103074,
+              34126311,
+              33050723
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "ad854fd85ac0d689b52cec084a382b50b67e70205d67b6fb4683558dab31e534",
+            "median_ns": 1503590,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1503590,
+              1522214,
+              1500631,
+              1500923,
+              1527048
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "ad854fd85ac0d689b52cec084a382b50b67e70205d67b6fb4683558dab31e534",
+            "median_ns": 1531049,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1531340,
+              1602340,
+              1531049,
+              1515673,
+              1521131
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "e2aae8517bb93159d97491973fed96263922c0d58eb1dfbbe20f02059e3f305d",
+            "median_ns": 32138761,
+            "mem_extra_bytes": 413696,
+            "payload_size": 114705,
+            "samples_ns": [
+              31936802,
+              32077510,
+              32270594,
+              32138761,
+              32161552
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "e2aae8517bb93159d97491973fed96263922c0d58eb1dfbbe20f02059e3f305d",
+            "median_ns": 1622465,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1518548,
+              1622465,
+              1644966,
+              1622756,
+              1544340
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "e2aae8517bb93159d97491973fed96263922c0d58eb1dfbbe20f02059e3f305d",
+            "median_ns": 1505548,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1530173,
+              1505548,
+              1498465,
+              1500340,
+              1513423
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "9740cbb7da33ea49c508847f8f23dadd55277b22d2ce280c3b7719094f010d2c",
+            "median_ns": 32468137,
+            "mem_extra_bytes": 413696,
+            "payload_size": 114705,
+            "samples_ns": [
+              32767347,
+              32708347,
+              32468137,
+              31961301,
+              32350054
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "9740cbb7da33ea49c508847f8f23dadd55277b22d2ce280c3b7719094f010d2c",
+            "median_ns": 1547714,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1558590,
+              1509673,
+              1547714,
+              1583632,
+              1535715
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "9740cbb7da33ea49c508847f8f23dadd55277b22d2ce280c3b7719094f010d2c",
+            "median_ns": 1504131,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1520839,
+              1504131,
+              1504257,
+              1498964,
+              1500090
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "765ce6b4eeab0d7567a422fe74b71bbed38f1f58c872bade5b28bb5f0a5e8790",
+            "median_ns": 32656721,
+            "mem_extra_bytes": 413696,
+            "payload_size": 114705,
+            "samples_ns": [
+              32493762,
+              32261469,
+              32778930,
+              32656721,
+              35805651
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "765ce6b4eeab0d7567a422fe74b71bbed38f1f58c872bade5b28bb5f0a5e8790",
+            "median_ns": 1530798,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1530798,
+              1538132,
+              1524548,
+              1540215,
+              1523715
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "765ce6b4eeab0d7567a422fe74b71bbed38f1f58c872bade5b28bb5f0a5e8790",
+            "median_ns": 1594715,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1594715,
+              1581382,
+              1649465,
+              1574549,
+              1608923
+            ],
+            "staging_highwater": 7646
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "4e5e8dec64fb61d7b586316a2248fb290288ad01a9387127674c10abcd322530",
+            "median_ns": 32721722,
+            "mem_extra_bytes": 413696,
+            "payload_size": 114705,
+            "samples_ns": [
+              33277223,
+              32721722,
+              33122098,
+              32516470,
+              32543137
+            ],
+            "staging_highwater": 248359
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "4e5e8dec64fb61d7b586316a2248fb290288ad01a9387127674c10abcd322530",
+            "median_ns": 1531923,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1515506,
+              1531923,
+              1549673,
+              1514173,
+              1587965
+            ],
+            "staging_highwater": 7646
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              4096
+            ],
+            "manifest_sha256": "4e5e8dec64fb61d7b586316a2248fb290288ad01a9387127674c10abcd322530",
+            "median_ns": 1522506,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1526757,
+              1516465,
+              1502590,
+              1522506,
+              1544840
+            ],
+            "staging_highwater": 7646
+          }
+        }
+      ]
+    },
+    "8x4x65536": {
+      "full": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "8f5d37eb3a59b71fbcf79d4ed6c96e352e48877e89e0fe639450f6a4389031c2",
+            "median_ns": 535372719,
+            "mem_extra_bytes": 4182016,
+            "payload_size": 2097152,
+            "samples_ns": [
+              542583749,
+              542940917,
+              531460119,
+              532479540,
+              535372719
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "8f5d37eb3a59b71fbcf79d4ed6c96e352e48877e89e0fe639450f6a4389031c2",
+            "median_ns": 25751984,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25401441,
+              27271698,
+              26008818,
+              25537566,
+              25751984
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "8f5d37eb3a59b71fbcf79d4ed6c96e352e48877e89e0fe639450f6a4389031c2",
+            "median_ns": 25851193,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25851193,
+              26149735,
+              24952981,
+              25746317,
+              26356652
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "7a3d12c683f6b6333d3c8103b8a8b8d4489577eb303a7da70daac14e238e6352",
+            "median_ns": 551335244,
+            "mem_extra_bytes": 4038656,
+            "payload_size": 2097152,
+            "samples_ns": [
+              560559284,
+              547580311,
+              551335244,
+              553903339,
+              538417731
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "7a3d12c683f6b6333d3c8103b8a8b8d4489577eb303a7da70daac14e238e6352",
+            "median_ns": 26456987,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25404649,
+              26700237,
+              26707113,
+              26456987,
+              25440066
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "7a3d12c683f6b6333d3c8103b8a8b8d4489577eb303a7da70daac14e238e6352",
+            "median_ns": 25302190,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25158939,
+              25444816,
+              25412107,
+              25094981,
+              25302190
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "82efedf2676d9512c38fdb5c1d305c7bade8ae7ff3971996da627d5555eaad01",
+            "median_ns": 539221276,
+            "mem_extra_bytes": 4153344,
+            "payload_size": 2097152,
+            "samples_ns": [
+              540541157,
+              539221276,
+              541997080,
+              537525602,
+              535815971
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "82efedf2676d9512c38fdb5c1d305c7bade8ae7ff3971996da627d5555eaad01",
+            "median_ns": 25075939,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              24941564,
+              25089606,
+              25051105,
+              25075939,
+              25279440
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "82efedf2676d9512c38fdb5c1d305c7bade8ae7ff3971996da627d5555eaad01",
+            "median_ns": 25059106,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25059106,
+              25189315,
+              25048314,
+              25211564,
+              25019772
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "932a196c712446beb77e49d08e215b690c8373db7690a8a2a7efccc567cde398",
+            "median_ns": 537004267,
+            "mem_extra_bytes": 4214784,
+            "payload_size": 2097152,
+            "samples_ns": [
+              532906083,
+              536893850,
+              544953842,
+              540001530,
+              537004267
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "932a196c712446beb77e49d08e215b690c8373db7690a8a2a7efccc567cde398",
+            "median_ns": 25567691,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25325440,
+              25567691,
+              25331732,
+              25675567,
+              25675609
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "932a196c712446beb77e49d08e215b690c8373db7690a8a2a7efccc567cde398",
+            "median_ns": 25984359,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25183898,
+              25922568,
+              25985568,
+              26476154,
+              25984359
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "fde6032846be8ef83dff61350efab5f184f90091b4cb8492fdee6cb9b1c5567d",
+            "median_ns": 545474637,
+            "mem_extra_bytes": 4214784,
+            "payload_size": 2097152,
+            "samples_ns": [
+              545474637,
+              538913983,
+              546159056,
+              553059085,
+              540864575
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "fde6032846be8ef83dff61350efab5f184f90091b4cb8492fdee6cb9b1c5567d",
+            "median_ns": 25858026,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              25858026,
+              26202944,
+              26413694,
+              25832901,
+              25681108
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "fde6032846be8ef83dff61350efab5f184f90091b4cb8492fdee6cb9b1c5567d",
+            "median_ns": 27275281,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              29213248,
+              28183952,
+              27275281,
+              26761197,
+              25750192
+            ],
+            "staging_highwater": 8158
+          }
+        }
+      ],
+      "short": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "e2e817a8cf956c5651017ab3bd2a9d9d6083b2fc904e6e38c1ccfa086de2bd03",
+            "median_ns": 526487181,
+            "mem_extra_bytes": 4214784,
+            "payload_size": 1835025,
+            "samples_ns": [
+              539465111,
+              532226414,
+              520193571,
+              524847215,
+              526487181
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "e2e817a8cf956c5651017ab3bd2a9d9d6083b2fc904e6e38c1ccfa086de2bd03",
+            "median_ns": 25090272,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              25090272,
+              24957355,
+              25147939,
+              25020106,
+              25138814
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "e2e817a8cf956c5651017ab3bd2a9d9d6083b2fc904e6e38c1ccfa086de2bd03",
+            "median_ns": 24414603,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              23997685,
+              23746184,
+              25751901,
+              25153357,
+              24414603
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "9c05cc281d929577bc10578fabea2fd4f43d7704b6eaa147f4e7ad409f6066f7",
+            "median_ns": 518871711,
+            "mem_extra_bytes": 4214784,
+            "payload_size": 1835025,
+            "samples_ns": [
+              567025727,
+              518393615,
+              536908343,
+              518871711,
+              518541502
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "9c05cc281d929577bc10578fabea2fd4f43d7704b6eaa147f4e7ad409f6066f7",
+            "median_ns": 24003968,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              23972051,
+              23927884,
+              24040134,
+              24003968,
+              24380301
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "9c05cc281d929577bc10578fabea2fd4f43d7704b6eaa147f4e7ad409f6066f7",
+            "median_ns": 23875384,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              23793885,
+              23529010,
+              24689760,
+              23875384,
+              23939718
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "20409772bdc0ea0419ed32b2dc5187d87ab9c1362525d41115416d38509c8f39",
+            "median_ns": 526662339,
+            "mem_extra_bytes": 4214784,
+            "payload_size": 1835025,
+            "samples_ns": [
+              512990708,
+              538235343,
+              541220511,
+              526662339,
+              518130460
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "20409772bdc0ea0419ed32b2dc5187d87ab9c1362525d41115416d38509c8f39",
+            "median_ns": 24586885,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              24630301,
+              24385551,
+              24586885,
+              24702885,
+              24565510
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "20409772bdc0ea0419ed32b2dc5187d87ab9c1362525d41115416d38509c8f39",
+            "median_ns": 24912010,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              25276094,
+              24914343,
+              24912010,
+              24768760,
+              24599635
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "1055733100bacddc867870d6e4be2885226f7c34eb6829f5f50646c9e99f33d4",
+            "median_ns": 518086710,
+            "mem_extra_bytes": 4169728,
+            "payload_size": 1835025,
+            "samples_ns": [
+              517774835,
+              514531375,
+              523201004,
+              519243336,
+              518086710
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "1055733100bacddc867870d6e4be2885226f7c34eb6829f5f50646c9e99f33d4",
+            "median_ns": 25069677,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              25049218,
+              25069677,
+              35029722,
+              27395928,
+              24511510
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "1055733100bacddc867870d6e4be2885226f7c34eb6829f5f50646c9e99f33d4",
+            "median_ns": 24835593,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              24645301,
+              24536010,
+              24835593,
+              24845843,
+              25436969
+            ],
+            "staging_highwater": 8158
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "646300014c50ece25888d9046182a925d313888c1e05c141ef13af9bd3c27476",
+            "median_ns": 518150169,
+            "mem_extra_bytes": 4276224,
+            "payload_size": 1835025,
+            "samples_ns": [
+              518150169,
+              514968459,
+              517565502,
+              584435736,
+              520015211
+            ],
+            "staging_highwater": 3750439
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "646300014c50ece25888d9046182a925d313888c1e05c141ef13af9bd3c27476",
+            "median_ns": 24573844,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              24432135,
+              24590802,
+              24890302,
+              24492843,
+              24573844
+            ],
+            "staging_highwater": 32734
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              4,
+              65536
+            ],
+            "manifest_sha256": "646300014c50ece25888d9046182a925d313888c1e05c141ef13af9bd3c27476",
+            "median_ns": 24148260,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              23799426,
+              23933884,
+              24148260,
+              24589302,
+              24581177
+            ],
+            "staging_highwater": 8158
+          }
+        }
+      ]
+    },
+    "8x8x4096": {
+      "full": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "f49017742476814c98f841ef2caf5aa9e74c769ab967cc08eb17dd4b57170fa6",
+            "median_ns": 66725699,
+            "mem_extra_bytes": 544768,
+            "payload_size": 131072,
+            "samples_ns": [
+              66725699,
+              66496156,
+              66533781,
+              66747240,
+              66822782
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "f49017742476814c98f841ef2caf5aa9e74c769ab967cc08eb17dd4b57170fa6",
+            "median_ns": 2131050,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2327927,
+              2165426,
+              2092925,
+              2131050,
+              2103551
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "f49017742476814c98f841ef2caf5aa9e74c769ab967cc08eb17dd4b57170fa6",
+            "median_ns": 2048217,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2048217,
+              2085842,
+              2068800,
+              2036550,
+              2037009
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "ad80ddbb7da455ac44b4ffdb58a1af38af0aab9a98810a3d6b71a47e181a4918",
+            "median_ns": 66167946,
+            "mem_extra_bytes": 544768,
+            "payload_size": 131072,
+            "samples_ns": [
+              69526751,
+              66167946,
+              65683485,
+              66235446,
+              65983903
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "ad80ddbb7da455ac44b4ffdb58a1af38af0aab9a98810a3d6b71a47e181a4918",
+            "median_ns": 2081467,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2043926,
+              2068759,
+              2081467,
+              2253343,
+              2219759
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "ad80ddbb7da455ac44b4ffdb58a1af38af0aab9a98810a3d6b71a47e181a4918",
+            "median_ns": 2055175,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2073175,
+              2345093,
+              2044633,
+              2055175,
+              2040842
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "9c92f43d3793e78b27d65726369ad24f04642e096c2fbe4be420a867ba0538bd",
+            "median_ns": 67222367,
+            "mem_extra_bytes": 548864,
+            "payload_size": 131072,
+            "samples_ns": [
+              66411489,
+              67704078,
+              67222367,
+              68575957,
+              67098492
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "9c92f43d3793e78b27d65726369ad24f04642e096c2fbe4be420a867ba0538bd",
+            "median_ns": 2030175,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2030175,
+              2043759,
+              2021592,
+              2022258,
+              2062258
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "9c92f43d3793e78b27d65726369ad24f04642e096c2fbe4be420a867ba0538bd",
+            "median_ns": 2040384,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2033717,
+              2154010,
+              2040384,
+              2092551,
+              2026342
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "e654c50d06640c3dc7f8bfb5e63ec457ddd8a0454ff87b9467880ad95cfa9402",
+            "median_ns": 66956241,
+            "mem_extra_bytes": 552960,
+            "payload_size": 131072,
+            "samples_ns": [
+              66628281,
+              65684902,
+              66956241,
+              70010254,
+              68270705
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "e654c50d06640c3dc7f8bfb5e63ec457ddd8a0454ff87b9467880ad95cfa9402",
+            "median_ns": 2063092,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2089259,
+              2068050,
+              2054259,
+              2063092,
+              2038092
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "e654c50d06640c3dc7f8bfb5e63ec457ddd8a0454ff87b9467880ad95cfa9402",
+            "median_ns": 2084134,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2056426,
+              2084134,
+              2077759,
+              2084551,
+              2222718
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "8422253b5361fbc8830d1bf1270fab3b79c7f3724225f5f69de4316c2b5ff539",
+            "median_ns": 66507822,
+            "mem_extra_bytes": 548864,
+            "payload_size": 131072,
+            "samples_ns": [
+              66213571,
+              67021283,
+              67243493,
+              66036362,
+              66507822
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "8422253b5361fbc8830d1bf1270fab3b79c7f3724225f5f69de4316c2b5ff539",
+            "median_ns": 2048092,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2053925,
+              2043175,
+              2048092,
+              2042550,
+              2050383
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "8422253b5361fbc8830d1bf1270fab3b79c7f3724225f5f69de4316c2b5ff539",
+            "median_ns": 2120801,
+            "mem_extra_bytes": 0,
+            "payload_size": 131072,
+            "samples_ns": [
+              2163384,
+              2083258,
+              2120801,
+              2134634,
+              2080718
+            ],
+            "staging_highwater": 8064
+          }
+        }
+      ],
+      "short": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "541312fc81576db7c1fa3012b64545b6d59a5e98fb1ecc73ad6438cca539cfb9",
+            "median_ns": 64309647,
+            "mem_extra_bytes": 544768,
+            "payload_size": 114705,
+            "samples_ns": [
+              64324563,
+              64346021,
+              64309647,
+              64229021,
+              64010854
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "541312fc81576db7c1fa3012b64545b6d59a5e98fb1ecc73ad6438cca539cfb9",
+            "median_ns": 1977508,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              2229676,
+              2046509,
+              1939883,
+              1977508,
+              1952050
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "541312fc81576db7c1fa3012b64545b6d59a5e98fb1ecc73ad6438cca539cfb9",
+            "median_ns": 1957633,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1944050,
+              1968008,
+              1989592,
+              1957633,
+              1937341
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "c4dcf3f6f2893e48627e5ecf351d034a8fb93658aca75ba87717af66669cd47f",
+            "median_ns": 64787440,
+            "mem_extra_bytes": 544768,
+            "payload_size": 114705,
+            "samples_ns": [
+              67194283,
+              66100321,
+              64787440,
+              64102313,
+              63429184
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "c4dcf3f6f2893e48627e5ecf351d034a8fb93658aca75ba87717af66669cd47f",
+            "median_ns": 2146051,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              2192468,
+              2146051,
+              2144926,
+              2145259,
+              2147051
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "c4dcf3f6f2893e48627e5ecf351d034a8fb93658aca75ba87717af66669cd47f",
+            "median_ns": 2041800,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              2063134,
+              2026717,
+              2041800,
+              2126967,
+              2031841
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "a873e0bd23f09bff0a3c37df095d101dd8675c888d47e6bbd43730f0ba99158e",
+            "median_ns": 69870670,
+            "mem_extra_bytes": 544768,
+            "payload_size": 114705,
+            "samples_ns": [
+              64025062,
+              64036145,
+              135406738,
+              69890420,
+              69870670
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "a873e0bd23f09bff0a3c37df095d101dd8675c888d47e6bbd43730f0ba99158e",
+            "median_ns": 2039967,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              2039967,
+              2268968,
+              2105384,
+              1955425,
+              1983050
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "a873e0bd23f09bff0a3c37df095d101dd8675c888d47e6bbd43730f0ba99158e",
+            "median_ns": 1987008,
+            "mem_extra_bytes": 139264,
+            "payload_size": 114705,
+            "samples_ns": [
+              1987008,
+              2075926,
+              1929466,
+              2024384,
+              1954259
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "93e3dca27c3ab5dcfdddc8eb20488d9a2f9988c153ef1274d11f382c8e4ac33e",
+            "median_ns": 65013025,
+            "mem_extra_bytes": 544768,
+            "payload_size": 114705,
+            "samples_ns": [
+              67412368,
+              63953520,
+              63517893,
+              65013025,
+              65124150
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "93e3dca27c3ab5dcfdddc8eb20488d9a2f9988c153ef1274d11f382c8e4ac33e",
+            "median_ns": 1962300,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1924466,
+              2138342,
+              2164051,
+              1962300,
+              1919966
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "93e3dca27c3ab5dcfdddc8eb20488d9a2f9988c153ef1274d11f382c8e4ac33e",
+            "median_ns": 1954300,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              2216509,
+              1957550,
+              1937258,
+              1954300,
+              1941675
+            ],
+            "staging_highwater": 8064
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "53ebc565f8482b2bf7b93127a71edb40e4cf77ec8bb6acde9e4c86d6f921400b",
+            "median_ns": 63978853,
+            "mem_extra_bytes": 544768,
+            "payload_size": 114705,
+            "samples_ns": [
+              63926895,
+              63978853,
+              64032021,
+              64135729,
+              63563518
+            ],
+            "staging_highwater": 318151
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "53ebc565f8482b2bf7b93127a71edb40e4cf77ec8bb6acde9e4c86d6f921400b",
+            "median_ns": 1970009,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1969925,
+              1987758,
+              1969008,
+              1970009,
+              2031134
+            ],
+            "staging_highwater": 8064
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              4096
+            ],
+            "manifest_sha256": "53ebc565f8482b2bf7b93127a71edb40e4cf77ec8bb6acde9e4c86d6f921400b",
+            "median_ns": 1940425,
+            "mem_extra_bytes": 0,
+            "payload_size": 114705,
+            "samples_ns": [
+              1926925,
+              1937925,
+              1940425,
+              2052300,
+              1971508
+            ],
+            "staging_highwater": 8064
+          }
+        }
+      ]
+    },
+    "8x8x65536": {
+      "full": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "b106bd84e67b837b863e680dd5786593884c4aead5e909525ef00da28df531d3",
+            "median_ns": 1073979019,
+            "mem_extra_bytes": 5263360,
+            "payload_size": 2097152,
+            "samples_ns": [
+              1079685854,
+              1064324264,
+              1065922598,
+              1073979019,
+              1087635858
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "b106bd84e67b837b863e680dd5786593884c4aead5e909525ef00da28df531d3",
+            "median_ns": 33008722,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              35625097,
+              33260555,
+              32994472,
+              33008722,
+              32453097
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "b106bd84e67b837b863e680dd5786593884c4aead5e909525ef00da28df531d3",
+            "median_ns": 33895055,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              33895055,
+              32630555,
+              33542847,
+              36873640,
+              35337306
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "8f4cc9183ca379f209a1a59dd2bcb933735d507fe36ba48b8a45e6b8c28569d2",
+            "median_ns": 1083180481,
+            "mem_extra_bytes": 5357568,
+            "payload_size": 2097152,
+            "samples_ns": [
+              1102945030,
+              1092665734,
+              1083180481,
+              1073188727,
+              1068835350
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "8f4cc9183ca379f209a1a59dd2bcb933735d507fe36ba48b8a45e6b8c28569d2",
+            "median_ns": 33255347,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              33255347,
+              33166764,
+              33376889,
+              33660139,
+              33185680
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "8f4cc9183ca379f209a1a59dd2bcb933735d507fe36ba48b8a45e6b8c28569d2",
+            "median_ns": 32939222,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              32835388,
+              35191139,
+              33783639,
+              32702847,
+              32939222
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0292d7b70ce285f6e5d9498a9d4688367c73361aedd1f776112f503c4109d7db",
+            "median_ns": 1072492602,
+            "mem_extra_bytes": 5120000,
+            "payload_size": 2097152,
+            "samples_ns": [
+              1066981974,
+              1070248142,
+              1084825273,
+              1072492602,
+              1121504954
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0292d7b70ce285f6e5d9498a9d4688367c73361aedd1f776112f503c4109d7db",
+            "median_ns": 32830305,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              32846180,
+              32830305,
+              32685389,
+              32699805,
+              33112513
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0292d7b70ce285f6e5d9498a9d4688367c73361aedd1f776112f503c4109d7db",
+            "median_ns": 33607639,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              34220389,
+              35216722,
+              33607639,
+              33033013,
+              33084180
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0a70321d98b62666ff979563d89eb3c340b0d1e819b89cca4cec4d32feee931b",
+            "median_ns": 1076565853,
+            "mem_extra_bytes": 5357568,
+            "payload_size": 2097152,
+            "samples_ns": [
+              1077467020,
+              1076565853,
+              1075591186,
+              1073479351,
+              1147189840
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0a70321d98b62666ff979563d89eb3c340b0d1e819b89cca4cec4d32feee931b",
+            "median_ns": 33545763,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              33318055,
+              33654847,
+              33276930,
+              33545763,
+              33679513
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "0a70321d98b62666ff979563d89eb3c340b0d1e819b89cca4cec4d32feee931b",
+            "median_ns": 33204805,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              32904305,
+              33377347,
+              33204805,
+              33493846,
+              33116139
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "cea9dfe858013477ec217cb87adcb9247bfb7b88ff2f5ef2bfffc242243c1875",
+            "median_ns": 1073268060,
+            "mem_extra_bytes": 5226496,
+            "payload_size": 2097152,
+            "samples_ns": [
+              1072524143,
+              1073268060,
+              1076071561,
+              1069004433,
+              1077075353
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "cea9dfe858013477ec217cb87adcb9247bfb7b88ff2f5ef2bfffc242243c1875",
+            "median_ns": 33672430,
+            "mem_extra_bytes": 139264,
+            "payload_size": 2097152,
+            "samples_ns": [
+              33538931,
+              33445472,
+              33672430,
+              33736472,
+              34207180
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "full",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "cea9dfe858013477ec217cb87adcb9247bfb7b88ff2f5ef2bfffc242243c1875",
+            "median_ns": 32760305,
+            "mem_extra_bytes": 0,
+            "payload_size": 2097152,
+            "samples_ns": [
+              32707138,
+              32965430,
+              32760305,
+              32934805,
+              32718430
+            ],
+            "staging_highwater": 8192
+          }
+        }
+      ],
+      "short": [
+        {
+          "old": {
+            "config": "old",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "3dbbbf5c7d45e27b72cd2cc9a2091efe813146a92f8257a3c81fa4fcca2cbaf8",
+            "median_ns": 1038409754,
+            "mem_extra_bytes": 5394432,
+            "payload_size": 1835025,
+            "samples_ns": [
+              1153193134,
+              1032634585,
+              1038409754,
+              1042194006,
+              1037555129
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "3dbbbf5c7d45e27b72cd2cc9a2091efe813146a92f8257a3c81fa4fcca2cbaf8",
+            "median_ns": 31029430,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31029430,
+              30959221,
+              34224847,
+              30681096,
+              31042638
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 0,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "3dbbbf5c7d45e27b72cd2cc9a2091efe813146a92f8257a3c81fa4fcca2cbaf8",
+            "median_ns": 31117054,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31186263,
+              30898179,
+              31117054,
+              30910304,
+              31236471
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "5b09fb6cc019eb9f7c8f11c70c5d46290b5d318d5f622ec0bc5e184101c76410",
+            "median_ns": 1059923680,
+            "mem_extra_bytes": 5378048,
+            "payload_size": 1835025,
+            "samples_ns": [
+              1109518450,
+              1047174008,
+              1041431464,
+              1091314275,
+              1059923680
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "5b09fb6cc019eb9f7c8f11c70c5d46290b5d318d5f622ec0bc5e184101c76410",
+            "median_ns": 30962429,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              30754971,
+              30962429,
+              30581096,
+              32000971,
+              31524054
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 1,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "5b09fb6cc019eb9f7c8f11c70c5d46290b5d318d5f622ec0bc5e184101c76410",
+            "median_ns": 34619639,
+            "mem_extra_bytes": 139264,
+            "payload_size": 1835025,
+            "samples_ns": [
+              34993014,
+              34693722,
+              34420556,
+              34427556,
+              34619639
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "d3d8b7278947d4c37e25bd008ceeee8eb6b0232d7170b311f11afa9b16fa84ff",
+            "median_ns": 1041341630,
+            "mem_extra_bytes": 5246976,
+            "payload_size": 1835025,
+            "samples_ns": [
+              1042221923,
+              1039531963,
+              1039099879,
+              1041341630,
+              1047466133
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "d3d8b7278947d4c37e25bd008ceeee8eb6b0232d7170b311f11afa9b16fa84ff",
+            "median_ns": 31220429,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31074721,
+              31220429,
+              30373929,
+              31646263,
+              31424221
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 2,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "d3d8b7278947d4c37e25bd008ceeee8eb6b0232d7170b311f11afa9b16fa84ff",
+            "median_ns": 31659013,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31730180,
+              31581180,
+              31590096,
+              31659013,
+              31976680
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "bc02a7a7270dfb0c87d72c3e019919d8a3d3b30b42c230dcc7b0c3c6e5df50d7",
+            "median_ns": 1041454630,
+            "mem_extra_bytes": 5394432,
+            "payload_size": 1835025,
+            "samples_ns": [
+              1047093841,
+              1037663045,
+              1042289589,
+              1035518086,
+              1041454630
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "bc02a7a7270dfb0c87d72c3e019919d8a3d3b30b42c230dcc7b0c3c6e5df50d7",
+            "median_ns": 30663429,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              30582221,
+              30806971,
+              30735345,
+              30663429,
+              30639221
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 3,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "bc02a7a7270dfb0c87d72c3e019919d8a3d3b30b42c230dcc7b0c3c6e5df50d7",
+            "median_ns": 31023805,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31135554,
+              30960055,
+              31023805,
+              31460555,
+              30935221
+            ],
+            "staging_highwater": 8192
+          }
+        },
+        {
+          "old": {
+            "config": "old",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "99e8f8fb5c4175fd4ec1b218bb3b16ab7e65907f96a6cac2fde329cf4fd2d8ad",
+            "median_ns": 1036462635,
+            "mem_extra_bytes": 5394432,
+            "payload_size": 1835025,
+            "samples_ns": [
+              1037058254,
+              1024579004,
+              1028818108,
+              1040213564,
+              1036462635
+            ],
+            "staging_highwater": 4803271
+          },
+          "t32": {
+            "config": "t32",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "99e8f8fb5c4175fd4ec1b218bb3b16ab7e65907f96a6cac2fde329cf4fd2d8ad",
+            "median_ns": 30871858,
+            "mem_extra_bytes": 0,
+            "payload_size": 1835025,
+            "samples_ns": [
+              30790191,
+              30995567,
+              30877692,
+              30871858,
+              30754233
+            ],
+            "staging_highwater": 32768
+          },
+          "t8": {
+            "config": "t8",
+            "group": 4,
+            "kind": "short",
+            "layout": [
+              8,
+              8,
+              65536
+            ],
+            "manifest_sha256": "99e8f8fb5c4175fd4ec1b218bb3b16ab7e65907f96a6cac2fde329cf4fd2d8ad",
+            "median_ns": 31250609,
+            "mem_extra_bytes": 139264,
+            "payload_size": 1835025,
+            "samples_ns": [
+              31694486,
+              31250609,
+              31129609,
+              31391776,
+              30999858
+            ],
+            "staging_highwater": 8192
+          }
+        }
+      ]
+    }
+  },
+  "summary": {
+    "8x4x4096": {
+      "full": {
+        "old": {
+          "median_ms": 33.429766,
+          "mem_extra": 413696,
+          "staging": 248359
+        },
+        "t32": {
+          "latency_vs_old": 0.048001323132204995,
+          "median_ms": 1.604673,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 7646
+        },
+        "t8": {
+          "latency_vs_old": 0.04852606506429031,
+          "median_ms": 1.622215,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 7646
+        }
+      },
+      "short": {
+        "old": {
+          "median_ms": 32.656721,
+          "mem_extra": 413696,
+          "staging": 248359
+        },
+        "t32": {
+          "latency_vs_old": 0.04690988418586177,
+          "median_ms": 1.531923,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 7646
+        },
+        "t8": {
+          "latency_vs_old": 0.04662152088080123,
+          "median_ms": 1.522506,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 7646
+        }
+      }
+    },
+    "8x4x65536": {
+      "full": {
+        "old": {
+          "median_ms": 539.221276,
+          "mem_extra": 4214784,
+          "staging": 3750439
+        },
+        "t32": {
+          "latency_vs_old": 0.047757729796997106,
+          "median_ms": 25.751984,
+          "mem_extra": 139264,
+          "mem_vs_old": -0.966958211856171,
+          "staging": 32734
+        },
+        "t8": {
+          "latency_vs_old": 0.04794171548972782,
+          "median_ms": 25.851193,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 8158
+        }
+      },
+      "short": {
+        "old": {
+          "median_ms": 518.871711,
+          "mem_extra": 4276224,
+          "staging": 3750439
+        },
+        "t32": {
+          "latency_vs_old": 0.04738528711194278,
+          "median_ms": 24.586885,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 32734
+        },
+        "t8": {
+          "latency_vs_old": 0.04705325513496726,
+          "median_ms": 24.414603,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 8158
+        }
+      }
+    },
+    "8x8x4096": {
+      "full": {
+        "old": {
+          "median_ms": 66.725699,
+          "mem_extra": 552960,
+          "staging": 318151
+        },
+        "t32": {
+          "latency_vs_old": 0.030919001687790486,
+          "median_ms": 2.063092,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 8064
+        },
+        "t8": {
+          "latency_vs_old": 0.030800351750530183,
+          "median_ms": 2.055175,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 8064
+        }
+      },
+      "short": {
+        "old": {
+          "median_ms": 64.78744,
+          "mem_extra": 544768,
+          "staging": 318151
+        },
+        "t32": {
+          "latency_vs_old": 0.030523014954750488,
+          "median_ms": 1.977508,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 8064
+        },
+        "t8": {
+          "latency_vs_old": 0.0302162425309597,
+          "median_ms": 1.957633,
+          "mem_extra": 139264,
+          "mem_vs_old": -0.7443609022556391,
+          "staging": 8064
+        }
+      }
+    },
+    "8x8x65536": {
+      "full": {
+        "old": {
+          "median_ms": 1073.979019,
+          "mem_extra": 5357568,
+          "staging": 4803271
+        },
+        "t32": {
+          "latency_vs_old": 0.030964615147663323,
+          "median_ms": 33.255347,
+          "mem_extra": 139264,
+          "mem_vs_old": -0.9740061162079511,
+          "staging": 32768
+        },
+        "t8": {
+          "latency_vs_old": 0.030917554638001728,
+          "median_ms": 33.204805,
+          "mem_extra": 139264,
+          "mem_vs_old": -0.9740061162079511,
+          "staging": 8192
+        }
+      },
+      "short": {
+        "old": {
+          "median_ms": 1041.34163,
+          "mem_extra": 5394432,
+          "staging": 4803271
+        },
+        "t32": {
+          "latency_vs_old": 0.029733209648019166,
+          "median_ms": 30.962429,
+          "mem_extra": 0,
+          "mem_vs_old": -1.0,
+          "staging": 32768
+        },
+        "t8": {
+          "latency_vs_old": 0.03000994880037592,
+          "median_ms": 31.250609,
+          "mem_extra": 139264,
+          "mem_vs_old": -0.9741837509491268,
+          "staging": 8192
+        }
+      }
+    }
+  }
+}

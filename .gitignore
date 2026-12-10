@@ -55,3 +55,4 @@ ENV/
 
 # OS metadata
 .DS_Store
+native/build/
