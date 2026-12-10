@@ -225,6 +225,20 @@
         "stripefoundry/wire.py"
       ],
       "responsibility": "以确定版本和严格字段合同编码归档清单。"
+    },
+    {
+      "id": "archive",
+      "paths": [
+        "stripefoundry/archive.py"
+      ],
+      "responsibility": "SFARC v1 自包含二进制归档的公开头、记录帧编解码、有限额度流式解析与单条带恢复校验。"
+    },
+    {
+      "id": "checkpoint",
+      "paths": [
+        "stripefoundry/checkpoint.py"
+      ],
+      "responsibility": "按检查点位置顺序接收、校验、原子替换归档并提供固定版本快照的读取接口。"
     }
   ],
   "workflows": [
@@ -414,6 +428,28 @@
       "failure": "任一数据槽缺失时无解",
       "verification": "比较原字节与精确缺片边界",
       "entry": "python3 -B -m stripefoundry systematic"
+    },
+    {
+      "id": "archive",
+      "name": "自包含归档顺序移交与同位置原子替换",
+      "module_ids": [
+        "archive",
+        "checkpoint",
+        "wire",
+        "integrity",
+        "recovery",
+        "join"
+      ],
+      "steps": [
+        "清单与全部槽顺序打包为 SFARC v1 单文件",
+        "诊断错头、越界长度、重复槽与记录截断",
+        "损坏槽按足够有效槽恢复并核对全档摘要",
+        "校验通过后原子替换同位置检查点并以新读者确认"
+      ],
+      "success": "四类坏样本分别报告原因；损坏槽恢复；新旧读者各读其版本；失败保留上一次确认档",
+      "failure": "错头、长度预算、重复槽、截断、有效槽不足或新读者确认失败均拒绝公开新档",
+      "verification": "python3 -B -m stripefoundry archive 与 python3 -B tests/test_archive_checkpoint.py",
+      "entry": "python3 -B -m stripefoundry archive"
     }
   ],
   "complexity": {
