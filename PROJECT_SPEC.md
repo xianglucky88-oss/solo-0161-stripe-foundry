@@ -14,6 +14,7 @@
 - `recover` 核对完整负载摘要。`read_range` 验证输入坐标集合，并对相交条带执行槽摘要与恢复核对。`repair` 返回缺失或已损坏槽的替换数据，由调用方负责写回。
 - `scrub` 区分缺失和损坏。损坏槽按擦除处理。`assign` 轮转分配故障域，`domain_margins` 报告丢失某单域后还可容忍的额外擦除数，负数表示已无法保证恢复。
 - 单归档上限为 8192 条带、10 万个槽及 4 MiB 已编码分片内容。k 和 m 均大于零且和至多 255，槽宽最多 65536 字节。
+- 流式恢复两路独立：发布端预告布局与负载长度后发送 UTF-8 JSON 清单，存储端按 4 字节大端条带号、2 字节大端槽号与预告槽宽的槽内容供片。清单长度上限按解码后字符数计算，收尾即独立确认；区间待两路合法收尾并按旧规则核对后交付，清单非法、流截断、重复槽、可用槽不足与系统槽身份不符各自可区分。
 
 ## 当前工作流
 
@@ -29,6 +30,7 @@
 | `rank` | 从生成矩阵取独立行，插入重复行再检查 | 秩从 3 下降到 2 | 重复并不虚增自由度 |
 | `empty` | 编码空字节，用空槽集恢复 | 恢复空字节且无条带 | 非空请求越界 |
 | `systematic` | 剥除全部奇偶槽，按原数据槽恢复 | 原样恢复且未读取奇偶槽 | 任一数据槽缺失时无解 |
+| `restore` | 预告后流式读入清单，两路任意就绪与切分供片，收尾后交付区间 | 各就绪顺序与切分下确认与 18 个区间字节一致 | 五类失败各自单独出现时可区分 |
 
 ## 模块职责
 
@@ -36,6 +38,8 @@
 | --- | --- |
 | `stripefoundry/__init__.py` | 导出供训练检查点存储层消费的公开 API。 |
 | `stripefoundry/__main__.py` | 从命令行运行受检的示例检查点工作流。 |
+| `stripefoundry/announce.py` | 编码并校验发布端预告的布局与负载长度。 |
+| `stripefoundry/assembly.py` | 流式校验清单形状并只保留相交条带的槽摘要。 |
 | `stripefoundry/assessment.py` | 区分缺失、损坏和通过清单验证的输入槽。 |
 | `stripefoundry/budget.py` | 限制单次存储操作的内存数据量和条带数。 |
 | `stripefoundry/bundle.py` | 定义编码操作交付给存储宿主的清单和分片。 |
@@ -62,9 +66,12 @@
 | `stripefoundry/repair.py` | 按需重建损坏和缺失槽并核验待提交内容。 |
 | `stripefoundry/scan.py` | 汇总整份归档的逐条带巡检结果。 |
 | `stripefoundry/selection.py` | 挑选足够多可用槽并附带失效条带号。 |
+| `stripefoundry/session.py` | 协调两路独立字节流完成区间恢复并区分失败类别。 |
 | `stripefoundry/split.py` | 划分原负载并按照数据槽宽度填充短尾。 |
 | `stripefoundry/stripe.py` | 为分片提供条带号与槽号两个坐标。 |
+| `stripefoundry/supply.py` | 解析供片记录并只保留请求相交条带的分片。 |
 | `stripefoundry/tables.py` | 构建 GF(256) 的原根幂表和对数表。 |
+| `stripefoundry/tokens.py` | 将分块文本切成 JSON 词法单元并拒绝非法形状。 |
 | `stripefoundry/wire.py` | 以确定版本和严格字段合同编码归档清单。 |
 
 ## 验证

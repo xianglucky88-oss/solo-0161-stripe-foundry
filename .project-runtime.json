@@ -47,6 +47,10 @@
     {
       "workflow_id": "systematic",
       "command": "python3 -B -m stripefoundry systematic"
+    },
+    {
+      "workflow_id": "restore",
+      "command": "python3 -B -m stripefoundry restore"
     }
   ]
 }

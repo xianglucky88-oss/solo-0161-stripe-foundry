@@ -17,6 +17,20 @@
       "responsibility": "从命令行运行受检的示例检查点工作流。"
     },
     {
+      "id": "announce",
+      "paths": [
+        "stripefoundry/announce.py"
+      ],
+      "responsibility": "编码并校验发布端预告的布局与负载长度。"
+    },
+    {
+      "id": "assembly",
+      "paths": [
+        "stripefoundry/assembly.py"
+      ],
+      "responsibility": "流式校验清单形状并只保留相交条带的槽摘要。"
+    },
+    {
       "id": "assessment",
       "paths": [
         "stripefoundry/assessment.py"
@@ -199,6 +213,13 @@
       "responsibility": "挑选足够多可用槽并附带失效条带号。"
     },
     {
+      "id": "session",
+      "paths": [
+        "stripefoundry/session.py"
+      ],
+      "responsibility": "协调两路独立字节流完成区间恢复并区分失败类别。"
+    },
+    {
       "id": "split",
       "paths": [
         "stripefoundry/split.py"
@@ -213,11 +234,25 @@
       "responsibility": "为分片提供条带号与槽号两个坐标。"
     },
     {
+      "id": "supply",
+      "paths": [
+        "stripefoundry/supply.py"
+      ],
+      "responsibility": "解析供片记录并只保留请求相交条带的分片。"
+    },
+    {
       "id": "tables",
       "paths": [
         "stripefoundry/tables.py"
       ],
       "responsibility": "构建 GF(256) 的原根幂表和对数表。"
+    },
+    {
+      "id": "tokens",
+      "paths": [
+        "stripefoundry/tokens.py"
+      ],
+      "responsibility": "将分块文本切成 JSON 词法单元并拒绝非法形状。"
     },
     {
       "id": "wire",
@@ -414,6 +449,31 @@
       "failure": "任一数据槽缺失时无解",
       "verification": "比较原字节与精确缺片边界",
       "entry": "python3 -B -m stripefoundry systematic"
+    },
+    {
+      "id": "restore",
+      "name": "两路流式区间恢复",
+      "module_ids": [
+        "session",
+        "announce",
+        "assembly",
+        "tokens",
+        "supply",
+        "assessment",
+        "selection",
+        "reconstruction",
+        "decoded"
+      ],
+      "steps": [
+        "预告布局与负载长度",
+        "清单收尾独立确认",
+        "任意就绪顺序与切分供片",
+        "两路收尾后交付区间"
+      ],
+      "success": "各就绪顺序与切分下确认与 18 个区间字节一致",
+      "failure": "清单非法、流截断、重复槽、可用槽不足与系统槽身份不符各自可区分",
+      "verification": "核对确认结果、区间字节与单一故障类别",
+      "entry": "python3 -B -m stripefoundry restore"
     }
   ],
   "complexity": {

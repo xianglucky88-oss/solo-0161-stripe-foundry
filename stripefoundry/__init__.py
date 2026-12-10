@@ -9,5 +9,6 @@ from .recovery import recover
 from .repair import repair
 from .scan import scrub
 from .selection import Unrecoverable
+from .session import Confirmation, Failure, NotReady, Session
 from .stripe import Stripe
 from .wire import dumps, loads
